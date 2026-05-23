@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Morning Light",
+    "year": 2024,
+    "medium": "Oil on canvas",
+    "dimensions": "24 x 36 in",
+    "description": "A study of early morning light filtering through trees.",
+    "imageFile": "morning-light.jpg",
+    "collection": "Landscapes"
+  },
+  {
+    "id": "2",
+    "title": "Still Life with Lemons",
+    "year": 2023,
+    "medium": "Watercolor",
+    "dimensions": "12 x 16 in",
+    "description": "A classic still life arrangement exploring warmth and texture.",
+    "imageFile": "still-life-lemons.jpg",
+    "collection": "Still Life"
+  },
+  {
+    "id": "3",
+    "title": "Blue Horizon",
+    "year": 2024,
+    "medium": "Acrylic on board",
+    "dimensions": "18 x 24 in",
+    "description": "An abstract exploration of sky meeting water.",
+    "imageFile": "blue-horizon.jpg",
+    "collection": "Abstract"
+  }
+]
